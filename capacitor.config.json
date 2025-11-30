@@ -1,0 +1,5 @@
+{
+  "appId": "com.ridesharing.app",
+  "appName": "RideSharingApp",
+  "webDir": "dist"
+}
